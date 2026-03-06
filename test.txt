@@ -1,0 +1,1 @@
+https://github.com/login/oauth/authorize?client_id=Iv1.0acdee22e0bba5eb&redirect_uri=https%3A%2F%2Fapi.netlify.com%2Fauth%2Fdone&state=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwaWQiOiI1YjFmZjc4M2FjN2ZmMjZjODIyOTI1NWIiLCJleHAiOjE3NzI3OTA2MTQsImxvZ2luIjpudWxsfQ.kYdkucK5hG91HfJ39moCIUgZsygwizghbRCagfDQdSc
